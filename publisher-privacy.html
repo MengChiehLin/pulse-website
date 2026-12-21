@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse News Publisher – Privacy Policy</title>
+    <meta name="description" content="Privacy policy for Pulse News Publisher, the internal tool Pulse News uses to publish its own videos through YouTube API Services.">
+    <link rel="canonical" href="https://pulse-news.app/publisher-privacy.html">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif; line-height: 1.65; color: #1a1a1a; background: #fff; margin: 0; }
+        main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+        h1 { font-size: 2rem; margin: 0 0 .25rem; }
+        h2 { font-size: 1.25rem; margin-top: 2.25rem; }
+        .meta { color: #666; margin-bottom: 2rem; }
+        a { color: #0b57d0; }
+        code { background: #f2f2f2; padding: 1px 5px; border-radius: 4px; }
+        footer { margin-top: 3rem; color: #666; font-size: .9rem; }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Pulse News Publisher – Privacy Policy</h1>
+    <p class="meta">Effective date: December 20, 2026 · Operated by Pulse News (<a href="https://pulse-news.app">pulse-news.app</a>)</p>
+
+    <h2>1. What Pulse News Publisher is</h2>
+    <p>Pulse News Publisher ("the Publisher") is an internal command-line tool. Pulse News uses it to upload the short news videos it produces to its own YouTube channel, <a href="https://www.youtube.com/@pulsenewsapp">@pulsenewsapp</a>. The Publisher is not offered to the public. It has no user accounts and does not access anyone else's YouTube channel or Google account.</p>
+    <p>This policy covers only the Publisher. The Pulse News mobile app has its own <a href="https://pulse-news.app/privacy.html">privacy policy</a>.</p>
+
+    <h2>2. Use of YouTube API Services</h2>
+    <p>The Publisher uses YouTube API Services. By using the Publisher, its operator agrees to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h2>3. Information the Publisher accesses</h2>
+    <p>The operator signs in with the Pulse News Google account through Google OAuth 2.0. The Publisher requests two scopes:</p>
+    <ul>
+        <li><code>youtube.upload</code>: to upload Pulse News videos and set their title, description, tags, privacy status, and thumbnail.</li>
+        <li><code>youtube.readonly</code>: to read the signed-in channel's ID and name, so the tool can confirm it is posting to the Pulse News channel and not another one.</li>
+    </ul>
+    <p>The Publisher does not access, collect, or store data about YouTube viewers, other channels, comments, or any other Google account.</p>
+
+    <h2>4. How information is used and stored</h2>
+    <ul>
+        <li>The OAuth access and refresh tokens are stored only on the Pulse News operator's own computer, in a local file readable only by that user. They are never uploaded to a server.</li>
+        <li>The channel ID and name are used only to check that the upload goes to the Pulse News channel. They are not kept after the run.</li>
+        <li>The videos and metadata the Publisher sends are content Pulse News created for publication on its own channel.</li>
+    </ul>
+
+    <h2>5. Sharing</h2>
+    <p>The Publisher does not sell, share, or disclose any information to third parties. The only service it communicates with is Google/YouTube, to carry out the uploads the operator requests.</p>
+
+    <h2>6. Cookies and tracking</h2>
+    <p>The Publisher is a command-line tool. It does not use cookies or tracking technologies, and it does not place, access, or recognize any cookies or similar data on any device or browser.</p>
+
+    <h2>7. Revoking access and deleting data</h2>
+    <ul>
+        <li>Access can be revoked at any time on the Google security settings page: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.</li>
+        <li>Deleting the local token file removes all stored authorization data immediately. Pulse News deletes it, and any other stored API data, within 7 days of access being revoked or the tool being retired.</li>
+        <li>Videos already published stay on YouTube until Pulse News deletes them in YouTube Studio.</li>
+    </ul>
+
+    <h2>8. Changes to this policy</h2>
+    <p>If this policy changes, the updated version and its effective date will be posted on this page.</p>
+
+    <h2>9. Contact</h2>
+    <p>Questions about this policy: <a href="mailto:support@pulse-news.app">support@pulse-news.app</a></p>
+
+    <footer>© 2026 Pulse News · <a href="https://pulse-news.app">pulse-news.app</a></footer>
+</main>
+</body>
+</html>
